@@ -1,0 +1,70 @@
+label, input, textarea, button {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    transition: border-color 0.3s;
+}
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    border-color: white;
+}
+input:focus, textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Arial', sans-serif;
+}
+.success-message {
+    color: green;
+    text-align: center;
+    margin-top: 20px;
+}
+.error-message {
+    color: red;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-contact {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+.btn-contact:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}

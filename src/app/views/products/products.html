@@ -1,0 +1,23 @@
+<app-header></app-header>
+
+<h1>Nuestros Productos</h1>
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea nesciunt, quibusdam ratione nulla natus excepturi dolorum dolores in consequatur architecto illo mollitia impedit corrupti modi aliquam ex necessitatibus! Eaque, qui!</p>
+
+<section>
+    @if (cargando) {
+        <p>Cargando productos...</p>
+    }
+    @for (product of products; track product.id) {
+
+        <app-product-card 
+        [image]="product.image"
+        [id]="product.id"
+        [title]="product.title"
+        [price]="product.price"
+        [description]="product.description"
+        [category]="product.category"
+        />
+
+    }
+</section>
+<app-footer></app-footer>

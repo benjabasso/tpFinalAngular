@@ -1,0 +1,10 @@
+
+<div class="product-card">
+    <img src="{{image}}" alt="{{title}}" class="product-image"/>
+    <div class="product-info">
+    <h2>{{title}}</h2>
+    <p class="price">${{price}}</p>
+    <p class="category">{{category}}</p>
+    <button [routerLink]="['/product-detail', id]" class="btn-viewmore">Ver más</button>
+    </div>
+</div>

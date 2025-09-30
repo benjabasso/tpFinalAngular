@@ -1,0 +1,21 @@
+<app-header></app-header>
+<h2>Página de Contacto</h2>
+<form [formGroup] = "contactForm" (submit)="onSubmit()">
+    <label>Nombre:</label>
+    <input type="text" formControlName="name"/>
+    @if(contactForm.get('name')?.invalid && contactForm.get('name')?.touched) {
+        <small style="color: red;">El nombre es obligatorio y debe tener 3 caracteres o mas</small>
+    }
+    <label>Correo Electrónico:</label>
+    <input type="email" formControlName="email" />
+    @if(contactForm.get('email')?.invalid && contactForm.get('email')?.touched) {
+        <small style="color: red;">El correo electrónico no es válido</small>
+    }
+    <label>Mensaje:</label>
+    <textarea formControlName="message"></textarea>
+    @if(contactForm.get('message')?.invalid && contactForm.get('message')?.touched) {
+        <small style="color: red;">El mensaje es obligatorio y debe tener 10 caracteres o mas</small>
+    }
+    <button class="btn-contact" type="submit">Enviar</button>
+</form>
+<app-footer></app-footer>
